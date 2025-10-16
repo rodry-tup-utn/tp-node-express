@@ -1,0 +1,47 @@
+node_modules/
+
+# Archivos de log generados por npm.
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+# ## Archivos de variables de entorno ##
+.env
+
+# ## Archivos de producción / Build ##
+# Archivos generados al compilar o empaquetar la aplicación para producción.
+/dist
+/build
+.next/
+.nuxt/
+/out/
+
+# Archivos autogenerados por Windows.
+Thumbs.db
+ehthumbs.db
+
+
+# ## Archivos de configuración del editor de código ##
+# Para evitar conflictos de configuración entre desarrolladores.
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+
+# ## Archivos de logs y reportes ##
+# Logs genéricos de la aplicación.
+logs
+*.log
+*.log.[0-9]
+
+# ## Archivos de caché y temporales ##
+.npm
+.eslintcache
+.yarn-integrity
+.cache
